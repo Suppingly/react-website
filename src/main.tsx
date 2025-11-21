@@ -1,19 +1,10 @@
-import { createRoot } from 'react-dom/client'
+import React from 'react'
+import ReactDOM from 'react-dom/client'
 import './styles/index.css'
-import Header from './components/Header.tsx'
-import Hero from './components/Hero.tsx'
-import Conference from './components/Conference.tsx'
-import Footer from './components/Footer.tsx'
+import App from './App.tsx'
 
-createRoot(document.getElementById('head')!).render(
-  <Header/>
-)
-createRoot(document.getElementById('hero')!).render(
-  <Hero/>
-)
-createRoot(document.getElementById('desc')!).render(
-  <Conference/>
-)
-createRoot(document.getElementById('footer')!).render(
-  <Footer/>
-)
+ReactDOM.createRoot(document.getElementById('root')!).render(
+    <React.StrictMode>
+        <App/>
+    </React.StrictMode>
+);

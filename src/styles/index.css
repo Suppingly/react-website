@@ -245,8 +245,8 @@ header{
     display:flex;
     justify-content: center;
     align-items: center;
-    width: 3%;
-    height: 75px;
+    width: 35px;
+    height: 100%;
 }
 
 /* ==== Навигационное меню ==== */

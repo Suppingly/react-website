@@ -3,6 +3,7 @@ import House from '../assets/images/house.jpg'
 function Hero() {
     return (
         <>
+        <main>
             <section className="container">
             <section className="hero_con">
                 <div className="hero_text">
@@ -19,6 +20,7 @@ function Hero() {
                 </div>
             </section>
         </section>
+        </main>
         </>
     )
 }

@@ -3,6 +3,7 @@ import dom from '../assets/icons/Дом.png'
 function Header(){
   return (
     <>
+      <header>
         <div className="header_home">
             <img src={dom} alt="" className="home_img"/>
         </div>
@@ -14,6 +15,7 @@ function Header(){
         <div className="button-login">
             Войти
         </div>
+      </header>
     </>
   )
 }
